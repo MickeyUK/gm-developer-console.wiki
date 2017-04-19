@@ -1,0 +1,1 @@
+The console is highly customizable. You can toggle various features and tweak the visual appearance. In the Create event for obj_console you will find two code blocks labelled Console and Textbox. In these code blocks you will find various settings, fully commented, that you can tweak. Take care when editing behavioral variables as you could break things.
