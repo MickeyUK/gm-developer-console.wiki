@@ -7,7 +7,7 @@ _The name of the command. This is what the user will enter into the console to e
 _This sets whether the command can only be executed if the variable con_admin is set to true in console configuration._
 
 ###### Secure? [bool]
-_This sets whether the command can only be executed if the variable con_admin is set to true in console configuration._
+_This sets whether the command can only be executed if the variable con_admin is set to true in the [configuration settings](https://github.com/MickeyUK/gm-developer-console/wiki/Configuring-the-Console) for the console._
 
 ###### Arguments [string] [optional]
 _Here you can set the expected arguments for the command, if there are any. These should be split up with a comma. If the user does not include these arguments when trying to execute the command, the command is not executed._
@@ -20,4 +20,4 @@ _Here you can set the expected data types for the arguments, if there are any. T
     console_add("game_end",false);
     console_add("wmode",false,"toggle","bool");
     console_add("score",true,"amount","real");
-    console_add("create_powerup",true,"x,y","real",real");
+    console_add("create_powerup",true,"x,y","real,real");
