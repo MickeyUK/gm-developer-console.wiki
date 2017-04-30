@@ -6,7 +6,7 @@ Double click the imported extension, then on the **Import Resources** tab, impor
 
 ![](https://image.ibb.co/fVXFy5/2.png)
 
-The object obj_console needs to be instantiated in the first room of your game. It is a persistent object, which means you do not need to create a new instance of the object when you change rooms.
+The object **obj_console** needs to be instantiated in the first room of your game. It is a persistent object, which means you do not need to create a new instance of the object when you change rooms.
 
 To learn how to use the console in game, see: [Using the Console in Game](https://github.com/MickeyUK/gm-developer-console/wiki/Using-the-Console-in-Game).
 
