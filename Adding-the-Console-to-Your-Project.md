@@ -2,7 +2,7 @@ To use the console in your project, you first need to import the [DeveloperConso
 
 ![](https://image.ibb.co/bsSb5k/1.png)
 
-Double click the imported extension, then on the **Import Resources** tab, import all the scripts, the font **fnt_open_sans_16** and the object obj_console.
+Double click the imported extension, then on the **Import Resources** tab, import all the scripts, the font **fnt_open_sans_16** and the object **obj_console**.
 
 ![](https://image.ibb.co/fVXFy5/2.png)
 
