@@ -21,3 +21,5 @@ _Here you can set the expected data types for the arguments, if there are any. T
     console_add("wmode",false,"toggle","bool");
     console_add("score",true,"amount","real");
     console_add("create_powerup",true,"x,y","real,real");
+
+Once a command is declared, you can tell the console what to do when the command is entered. See: [Executing Commands](https://github.com/MickeyUK/gm-developer-console/wiki/Executing-Commands)
