@@ -1,4 +1,4 @@
-To declaring a new command to the console, first it needs to be declared in the **Commands** code block inside the **Create** event for **obj_console**. You can use the **console_add()** script to declare new commands. This script takes 4 arguments:
+To use a command in the console, first it needs to be declared in the **Commands** code block inside the **Create** event for **obj_console**. You can use the **console_add()** script to declare new commands. This script takes 4 arguments:
 
 ###### Command [string]
 _The name of the command. This is what the user will enter into the console to execute the command._
