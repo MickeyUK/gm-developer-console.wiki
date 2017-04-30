@@ -13,7 +13,7 @@ _This sets whether the command can only be executed if the variable con_admin is
 _Here you can set the expected arguments for the command, if there are any. These should be split up with a comma. If the user does not include these arguments when trying to execute the command, the command is not executed._
 
 ###### Argument types [string] [optional]
-_Here you can set the expected data types for the arguments, if there are any. These should be split up with a comma. If the submitted arguments do not match the corresponding data types then the command is not executed._
+_Here you can set the expected data types for the arguments, if there are any. These should be split up with a comma. If the submitted arguments do not match the corresponding data types then the command is not executed. Should be either 'real' or 'string' type, but you can declare other types in **User Defined Event 4**._
 
 #### Examples
 
