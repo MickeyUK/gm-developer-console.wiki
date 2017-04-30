@@ -1,3 +1,13 @@
-To use the console in your project, you will have to import all the scripts and the **obj_console** object. The **obj_demo** object is just a quick example that uses the console. The font for the console by default is Open Sans, so you will need to import **fnt_open_sans_16** if you wish to use that. The font is not included as an asset, so you'll have to [download](https://www.fontsquirrel.com/fonts/open-sans) and install it if you wish to edit the font. You can [configure](https://github.com/MickeyUK/gm-developer-console/wiki/Configuring-the-Console) the console to use a different font however.
+To use the console in your project, you first need to import the [DeveloperConsole extension](https://github.com/MickeyUK/gm-developer-console/releases).
 
-**obj_console** should be placed in the first room of your game. It is a persistent object, meaning it will remain when transitioning between rooms.
+![](https://image.ibb.co/bsSb5k/1.png)
+
+Double click the imported extension, then on the **Import Resources** tab, import all the scripts, the font **fnt_open_sans_16** and the object obj_console.
+
+![](https://image.ibb.co/fVXFy5/2.png)
+
+The object obj_console needs to be instantiated in the first room of your game. It is a persistent object, which means you do not need to create a new instance of the object when you change rooms.
+
+To learn how to use the console in game, see: [Using the Console in Game](https://github.com/MickeyUK/gm-developer-console/wiki/Using-the-Console-in-Game).
+
+To learn how to add commands to the console, see: [Declaring Commands](https://github.com/MickeyUK/gm-developer-console/wiki/Declaring-Commands).
